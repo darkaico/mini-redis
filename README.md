@@ -1,5 +1,9 @@
-[![Build Status](https://travis-ci.org/darkaico/mini-redis.svg?branch=master)](https://travis-ci.org/darkaico/mini-redis)
-[![Coverage Status](https://coveralls.io/repos/github/darkaico/mini-redis/badge.svg?branch=master)](https://coveralls.io/github/darkaico/mini-redis?branch=master)
+> [!NOTE]
+> **Archived project**
+>
+> I built Mini-Redis in 2020 to learn how Redis commands work. I’m keeping the original Python library and API here so you can follow a command from the HTTP request to the underlying data structure.
+>
+> This project is no longer maintained. Its dependencies may be outdated. Please don’t use it in production.
 
 # Mini-Redis Implementation
 
